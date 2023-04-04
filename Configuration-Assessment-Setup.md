@@ -36,7 +36,7 @@ pause
 
 ***
 
-# Disable WinRM and Firewall rules
+##  Disable WinRM and Firewall rules
 
 Following below step to disable the WinRM and remove the firewall setting after the CA scan is finished
 
