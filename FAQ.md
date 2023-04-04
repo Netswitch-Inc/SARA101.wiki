@@ -1,13 +1,13 @@
-## 1. What components are included with SARA?
+## What components are included with SARA?
 > It includes Penetration testing, configuration assessment, inventory assessment, and the Unity single pane of glass dashboard.
 
-## 2. How long does assessment take?
+## How long does assessment take?
 > Between one week to one month, depending on the number of devices in your system.
 
-## 3. Does SARA affect our production environment during the assessment?
+## Does SARA affect our production environment during the assessment?
 > No, unless you choose proactive assessment which tests for things such as DHCP poisoning and IP spoofing.
 
- ## Can SARA deploy in a cloud environment?
+## Can SARA deploy in a cloud environment?
 > Yes, it can deploy in both cloud and on-premises environment.
 
 ## Which cloud services do SARA support?
