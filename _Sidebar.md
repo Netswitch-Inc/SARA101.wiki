@@ -1,4 +1,4 @@
-* [What is SARA?](https://github.com/Netswitch-Inc/SARA101/wiki/Home)
+* [What is SARA?](https://github.com/Netswitch-Inc/SARA101/wiki/What-is-SARA%3F)
   - Configuration Assessment
      1. [Setup WinRM by Script](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup-via-script)
      2. [Setup WinRM by GPO](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup-via-GPO)
