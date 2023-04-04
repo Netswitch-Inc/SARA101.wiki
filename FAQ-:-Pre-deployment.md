@@ -1,5 +1,3 @@
-# Pre-deployment
-
 ## What components are included with SARA?
 *  It includes Penetration testing, configuration assessment, inventory assessment, and the Unity single pane of glass dashboard.
 
@@ -23,8 +21,6 @@
 
 ## What are potential issues that can come up during the assessment?
 * Some printers enable anonymous FTP servers. The penetration test will try to login as an anonymous user and upload some binary file into the printer. This might cause the printer to beegin printing garbage and waste paper in the machine. To avoid this potentiality, user may exclude printer IPs in the configuration stage.
-
-# While SARA Running
 
 ### Can we stop it in case anything happens?
 * Yes, we include a "kill switch" to stop the assessment if necessary.
