@@ -1,3 +1,8 @@
+## Table of Contents
+
+- [Enable WinRM via GPO](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup-via-GPO#enable-winrm-via-gpo)
+- [Create new Firewall rule via GPO](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup-via-GPO#create-new-firewall-rule-via-gpo)
+
 # Enable WinRM via GPO
 ### First, we need to create a Group Policy object for your domain. 
 
