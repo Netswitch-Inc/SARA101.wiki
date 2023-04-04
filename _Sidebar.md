@@ -1,5 +1,7 @@
 * [Home](https://github.com/Netswitch-Inc/SARA101/wiki/Home)
-  1. [Configuration Assessment](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup) 
+  1. [Configuration Assessment](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup)
+     1. [Setup WinRM by Script](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup)
+     2. [Setup WinRM by GPO](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup)
   2. [Penetration testing](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup)
   3. [Inventory assessment](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup)
   4. [Unity](https://github.com/Netswitch-Inc/SARA101/wiki/Configuration-Assessment-Setup)
