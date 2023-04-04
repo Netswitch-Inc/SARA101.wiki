@@ -1,6 +1,13 @@
 ## Enable WinRM and Create Firewall rules
 
-Run the following script in order to setup your system for the configuration assessment:
+Following below step to enable the WinRM and remove the firewall setting after the CA scan is finished
+
+1. Copy the below script to target desktop and saved as `revert.bat` file
+2. Change the `ALLOWED_IP=192.168.1.100` to the CA sacnner IP
+2. Launch CMD as administrator
+3. Type `cd c:\Users\(username)\Desktop` to go to the path
+4. Type `.\revert.bat` and run the script 
+
 
 ```@echo off
 REM This script enables WinRM on a Windows Server machine and adds a firewall rule to allow access to WinRM from a specific IP address.
