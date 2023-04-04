@@ -12,8 +12,8 @@ Overall, if you are looking for a powerful and reliable tool to help you with yo
 
 SARA uses multiple virtual machines which each perform different functions essential to improving your network's security.
 
-### CIS Assessor
-> Assesses the network's system and settings in order to detect changes which may improve the security of that system.
+### Configuration Assessment
+> A tool that used a comprehensive methodology to evaluate an organization's cybersecurity posture, and make recommendations for improvement. It help organizations to effectively implement the CIS Controls and align them with their business objectives. The goal is  helping organizations improve their cybersecurity defenses and protect against cyber threats.
 
 <img width="150" alt="CA" src="https://user-images.githubusercontent.com/56099606/229933079-0a134bcb-d136-4842-b120-96c961e999e0.png">
 
