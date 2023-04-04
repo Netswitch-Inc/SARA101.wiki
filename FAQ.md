@@ -1,6 +1,6 @@
 # Pre-deployment
 
-### What components are included with SARA?
+## What components are included with SARA?
 *  It includes Penetration testing, configuration assessment, inventory assessment, and the Unity single pane of glass dashboard.
 
 ## How long does assessment take?
