@@ -1,3 +1,5 @@
+## Enable WinRM and Create Firewall rules
+
 Run the following script in order to setup your system for the configuration assessment:
 
 ```@echo off
