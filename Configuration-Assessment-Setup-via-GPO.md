@@ -85,9 +85,9 @@ Now you must allow for inbound remote administration by updating the firewall ru
 
 > Windows Firewall: Allow inbound remote administration exception 
 
-1. Using the Group Policy Management Editor, from the menu tree, click `Computer Configuration > Policies > Administrative Templates: Policy definitions > Network > Network Connections > Windows Firewall > Domain Profile`. 
+1. Using the Group Policy Management Editor, from the menu tree, click `Computer Configuration > Policies > Administrative Templates: Policy definitions > Network > Network Connections > Windows Defender Firewall > Domain Profile`. 
 
-1. Right-click on `Windows Firewall: Allow inbound remote administration exception` and click Edit. 
+1. Right-click on `Windows Defender Firewall: Allow inbound remote administration exception` and click Edit. 
 
 1. Select `Enabled`. 
 
@@ -107,7 +107,7 @@ Now you must allow for inbound remote administration by updating the firewall ru
 
 > Almost done! The last step is to create a new inbound firewall rule and update the network list manager for unidentified networks. 
 
-1. From the menu tree, click `Computer Configuration > Policies > Windows Settings > Security Settings > Windows Firewall with Advanced Security > Windows Firewall with Advanced Security > Inbound Rules. `
+1. From the menu tree, click `Computer Configuration > Policies > Windows Settings > Security Settings > Windows Defender Firewall with Advanced Security > Windows Defender Firewall with Advanced Security > Inbound Rules. `
 
 1. Right-click on Inbound Rules and click New Rule. 
 
@@ -131,11 +131,11 @@ Now you must allow for inbound remote administration by updating the firewall ru
 
 1. Click OK. 
 
-1. From the menu tree, click Computer Configuration > Policies > Windows Settings > Security Settings > Network List Manager Policies. 
+1. From the menu tree, click `Computer Configuration > Policies > Windows Settings > Security Settings > Network List Manager Policies`. 
 
-1. Right-click Unidentified Networks and click Properties. 
+1. Right-click Unidentified Networks and click `Properties`. 
 
-1. Change the location type from Not configured to Private. 
+1. Change the location type from `Not configured` to `Private`. 
 
 1. Click OK. 
 
