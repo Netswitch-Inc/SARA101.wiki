@@ -23,15 +23,15 @@ Next, edit the new Group Policy object you just created. When you are done, ther
 
 > Allow remote server management through WinRM
 
-1. Right-click on the new `Enable WinRM Group Policy Object` and select `Edit`. 
+1. Right-click on the new `Enable WinRM` Group Policy Object and select `Edit`. 
 
 1. From the menu tree, click `Computer Configuration > Policies > Administrative Templates: Policy definitions > Windows Components > Windows Remote Management (WinRM) > WinRM Service` 
 
 1. Right-click on `Allow remote server management through WinRM` and click Edit. 
 
-1. Select `Enabled to allow remote server management through WinRM`
+1. Select enabled to `Allow remote server management through WinRM`
 
-1. Enter an asterisk (*) into each field. 
+1. Enter an asterisk (*) into each field
 
 1. Click `OK`. 
 
@@ -42,14 +42,6 @@ Next, edit the new Group Policy object you just created. When you are done, ther
 1. Select `Enabled` 
 
 1. Click `OK`. 
-
-> Allow remote server management through WinRM
-
-1. Right-click on `Allow remote server management through WinRM   `
-
-1. Select Enabled and enter asterisk (*) into each field 
-
-1. Click `OK`
 
 > Enable Trusted Hosts 
 
@@ -63,8 +55,6 @@ Next, edit the new Group Policy object you just created. When you are done, ther
 
 1. Click `OK`
 
- 
-
 ### Now that Windows Remote Management has been enabled on the Group Policy, you need to enable the service that goes with it. 
 
 1. From the `Group Policy Management Editor window, click Preferences > Control Panel Settings > Services`
@@ -75,7 +65,7 @@ Next, edit the new Group Policy object you just created. When you are done, ther
 
 1. Enter `WinRM` as the service name 
 
-1. Select `Start service as the service action` 
+1. Select `Start service` as the service action
 
 1. All remaining details can stay on the defaults. Click OK
 
